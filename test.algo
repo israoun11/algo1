@@ -1,0 +1,21 @@
+ALGORITHM algorithm_name
+VAR
+    v1, v2: ARRAY_OF FLOAT[50];
+    ps: FLOAT;
+    i, n: INTEGER
+BEGIN
+    Read(n); //Number of pairs of vectors to check
+    FOR i FROM & TO n DO 
+      //1.fill vectores v1 and v2 with values 
+      read(v1);
+      read(v2);
+      //2. Call the procedure
+      dot_product(v1, v2, ps);
+      //3. Check the result
+      IF (ps=0) THEN
+        write ("Vectors are orthogonal")
+      ELSE
+        write ("Vectors are NOT orthogonal")
+      END_IF
+    END_FOR
+END
